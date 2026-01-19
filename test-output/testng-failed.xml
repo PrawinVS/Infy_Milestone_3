@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [HerokuApp Suite]">
+  <test thread-count="5" name="HerokuApp Tests(failed)">
+    <classes>
+      <class name="pagestest.EntryAdTest">
+        <methods>
+          <include name="verifyEntryAdCanBeClosed"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- pagestest.EntryAdTest -->
+    </classes>
+  </test> <!-- HerokuApp Tests(failed) -->
+</suite> <!-- Failed suite [HerokuApp Suite] -->

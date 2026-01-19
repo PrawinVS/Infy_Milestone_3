@@ -1,0 +1,23 @@
+
+
+<suite name="HerokuApp Suite">
+
+    <test name="HerokuApp Tests">
+        <classes>
+           <class name="pagestest.ABTestingTest"/>       
+           <class name="pagestest.BasicAuthTest"/>
+           <class name="pagestest.BrokenImagesTest"/>
+           <class name="pagestest.ChallengingDOMTest"/>        
+           <class name="pagestest.CheckboxesTest"/> 
+           <class name="pagestest.ContextMenuTest"/>             
+           <class name="pagestest.DigestAuthenticationTest"/> 
+           <class name="pagestest.DisappearingElementsTest"/> 
+           <class name="pagestest.DragAndDropTest"/> 
+           <class name="pagestest.DropdownTest"/>
+           <class name="pagestest.DynamicControlsTest"/>
+           <class name="pagestest.DynamicLoadingTest"/>
+           <class name="pagestest.EntryAdTest"/> 
+        </classes>
+    </test>
+
+</suite>
